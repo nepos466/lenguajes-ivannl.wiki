@@ -13,3 +13,4 @@ Tarea fin de semana // hacer una excepcion minimo de 4 caracteres y maximo 10 ca
 Tarea para el jueves: En una hoja en blanco la solución del número 8 
 y junto con eso 10 veces la solución a MANOO ya sea pluma o lapiz.
 usuario, alumno, profesor y prestamo
+Repositorio: https://github.com/daton/lenguajes-juancm
